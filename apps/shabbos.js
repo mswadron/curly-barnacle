@@ -104,6 +104,14 @@
     const hal = m.halacha ? `<div class="halacha"><span class="eyebrow">${lang === 'he' ? 'הלכה' : 'Halacha'}</span>
         <span class="who">${esc(m.halacha.who)}</span> <a class="daf" href="${m.halacha.link}" target="_blank" rel="noopener">${esc(m.halacha.daf)}</a>${perushBtn(m.halacha.ref)}
         <p class="quote he">${esc(m.halacha.q)}</p>${perushPanel(m.halacha.ref)}</div>` : '';
+    const asks = (m.asks || []).map((k) => `<div class="ask">
+        <span class="eyebrow">${lang === 'he' ? 'שאלה' : 'Question'}<i class="ed">${esc(lang === 'he' ? k.by.he : k.by.en)}</i></span>
+        <p class="${lang === 'he' ? 'he' : 'en'} ask-q">${esc(lang === 'he' ? k.q.he : k.q.en)}</p>
+        ${lang === 'en' ? `<p class="he sub">${esc(k.q.he)}</p>` : ''}
+        ${(k.answers || []).map((r) => `<div class="move ans"><div class="move-head"><span class="who">${esc(r.who)}</span>
+          <a class="daf" href="${r.link}" target="_blank" rel="noopener">${esc(r.daf)}</a></div>
+          <p class="quote he">${esc(r.q)}</p></div>`).join('')}
+      </div>`).join('');
     return `<article class="card${m.pending ? ' is-pending' : ''}" id="m${m.id}">
       <header class="card-head">
         <div class="num">${numLabel(m.id)}</div>
@@ -114,6 +122,7 @@
         <p class="he mtext">${esc(m.text)}</p></div>
       ${gap}
       ${m.moves.length || m.pending ? `<div class="moves"><span class="eyebrow">${lang === 'he' ? 'הגמרא' : 'The Gemara'}</span>${moves}</div>` : ''}
+      ${asks}
       ${hal}
       <div class="simen"><span class="eyebrow">${lang === 'he' ? 'סימן' : 'Mnemonic'}</span><span class="blank">${lang === 'he' ? 'יתווסף' : 'to come'}</span></div>
     </article>`;
