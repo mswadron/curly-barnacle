@@ -47,3 +47,6 @@ Prompted by 1:1, where the second clause (שאור בכזית וחמץ בככו�
 
 ## Chapter and Mishnah jump bar (2026-11-23)
 - Under the sticky perek bar there is now a second sticky row listing the mishnayos of the selected perek (Hebrew letters in HE, numbers in EN). Tapping one scrolls to that card and sets the URL hash (#m2-3), so a link to a specific Mishnah opens on it. Hidden while "כל המסכת" is selected. Same on the Shabbos page.
+
+## 1:9 the Ran (2026-12-01)
+- By the author's decision, the Ran's reading of the Mishnah now sits on the 1:9 card: a tag 4 box (ר"ן על הרי"ף, רי"ף ביצה ז.) with his reasons, "שאינה ראויה היום שאין טוחנין ביו"ט" for the Tanna Kamma and "שמא יבשל בקדר' ויכתשה במכתשת קטנה" for Rabbi Shimon, and a הלכה line from the same Ran: the Rif rules like Rabbi Shimon, the Rambam (הל' יו"ט פ"ה) like the Tanna Kamma. First box on the page quoting a Rishon rather than the Gemara; the earlier open items (Rashi on 1:2 stove ash, Tosafos Yom Tov on 1:2 house/courtyard, Rashi on 1:6 גזרה שוה) can now follow this precedent if the author wants.

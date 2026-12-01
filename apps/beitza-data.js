@@ -774,8 +774,8 @@ window.BEITZA_DATA = {
    },
    "text": "בֵּית שַׁמַּאי אוֹמְרִים, אֵין מְשַׁלְּחִין בְּיוֹם טוֹב אֶלָּא מָנוֹת. וּבֵית הִלֵּל אוֹמְרִים, מְשַׁלְּחִין בְּהֵמָה חַיָּה וָעוֹף, בֵּין חַיִּין בֵּין שְׁחוּטִין. מְשַׁלְּחִין יֵינוֹת שְׁמָנִים וּסְלָתוֹת וְקִטְנִיּוֹת, אֲבָל לֹא תְבוּאָה, וְרַבִּי שִׁמְעוֹן מַתִּיר בִּתְבוּאָה:",
    "gap": {
-    "he": "לפי לשון המשנה, בית הלל מתירים לשלוח בהמה חיה ועוף, יינות שמנים סלתות וקטניות, אבל לא תבואה, ורבי שמעון מתיר בתבואה. רב יחיאל בברייתא מוסיף תנאי: ובלבד שלא יעשה זאת בשורה, ואין שורה פחותה משלושה בני אדם. ורבי שמעון בברייתא מפרש את היתרו: תבואה כגון חיטים לעשות מהן לודיות, שעורים ליתן לפני בהמתו, עדשים לעשות מהן רסיסין.",
-    "en": "As written, Beis Hillel permit sending animals, wild animals and birds, wines, oils, flours and legumes, but not grain, and Rabbi Shimon permits grain. Rav Yechiel in a baraisa adds a condition: as long as it is not done in a procession, and a procession is no fewer than three people. And Rabbi Shimon in a baraisa spells out his permit: grain such as wheat to make ludyos from it, barley to put before one's animal, lentils to make resisin from them."
+    "he": "לפי לשון המשנה, בית הלל מתירים לשלוח בהמה חיה ועוף, יינות שמנים סלתות וקטניות, אבל לא תבואה, ורבי שמעון מתיר בתבואה. רב יחיאל בברייתא מוסיף תנאי: ובלבד שלא יעשה זאת בשורה, ואין שורה פחותה משלושה בני אדם. ורבי שמעון בברייתא מפרש את היתרו: תבואה כגון חיטים לעשות מהן לודיות, שעורים ליתן לפני בהמתו, עדשים לעשות מהן רסיסין. והר"ן מפרש את טעם המשנה: תבואה אינה ראויה היום שאין טוחנין ביום טוב, ורבי שמעון מתיר שמא יבשל בקדרה ויכתשה במכתשת קטנה; ולדבריו הרי"ף פוסק כרבי שמעון, והרמב"ם פוסק כתנא קמא.",
+    "en": "As written, Beis Hillel permit sending animals, wild animals and birds, wines, oils, flours and legumes, but not grain, and Rabbi Shimon permits grain. Rav Yechiel in a baraisa adds a condition: as long as it is not done in a procession, and a procession is no fewer than three people. And Rabbi Shimon in a baraisa spells out his permit: grain such as wheat to make ludyos from it, barley to put before one's animal, lentils to make resisin from them. The Ran explains the Mishnah's reason: grain is not usable today, since one may not grind on Yom Tov, and Rabbi Shimon permits it since he may cook it in a pot and pound it in a small mortar; and in his view the Rif rules like Rabbi Shimon, and the Rambam like the Tanna Kamma."
    },
    "moves": [
     {
@@ -790,6 +790,15 @@ window.BEITZA_DATA = {
      "ref": "14b.10"
     },
     {
+ "tags": [
+  4
+ ],
+ "who": "ר\"ן על הרי\"ף",
+ "daf": "רי\"ף ביצה ז.",
+ "link": "https://www.sefaria.org/Ran_on_Beitzah.7a.11",
+ "q": "אבל לא את התבואה. שאינה ראויה היום שאין טוחנין ביו\"ט שהיה לו לטחון מאתמול שלא תפיג טעמה: ור\"ש מתיר בתבואה. שמא יבשל בקדר' ויכתשה במכתשת קטנה:"
+},
+    {
      "tags": [
       1
      ],
@@ -800,7 +809,7 @@ window.BEITZA_DATA = {
      "ref": "14b.11"
     }
    ],
-   "halacha": null
+   "halacha": {"who": "ר\"ן על הרי\"ף", "daf": "רי\"ף ביצה ז.", "link": "https://www.sefaria.org/Ran_on_Beitzah.7a.15", "q": "רסיסים. מאכל העשוי מן העדשים ונראה שדעת הרב אלפסי ז\"ל לפסוק כר\"ש מדפרשיה מילתיה אבל הרמב\"ם ז\"ל פסק בפרק חמישי מהלכות י\"ט כתנא קמא דאמר אבל לא את התבואה:"}
   },
   {
    "id": "1-10",
