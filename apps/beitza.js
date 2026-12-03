@@ -179,13 +179,13 @@
   }
 
   document.querySelectorAll('.lang button').forEach((b) => b.onclick = () => { lang = b.dataset.lang; render(); });
-  const ZS = [1, 1.15, 1.3, 1.5, 1.75];
-  let zi = 0;
-  try { zi = Math.min(ZS.length - 1, Math.max(0, +localStorage.getItem('limud-fs') || 0)); } catch (e) {}
+  const ZS = [0.85, 1, 1.15, 1.3, 1.5, 1.75];
+  let zi = 1;
+  try { const v = localStorage.getItem('limud-fs2'); if (v !== null) zi = Math.min(ZS.length - 1, Math.max(0, +v)); } catch (e) {}
   function applyZ() {
     document.documentElement.style.setProperty('--z', ZS[zi]);
     document.querySelectorAll('.fs button').forEach((b) => { b.disabled = (b.dataset.fs === '-1' && zi === 0) || (b.dataset.fs === '1' && zi === ZS.length - 1); });
-    try { localStorage.setItem('limud-fs', zi); } catch (e) {}
+    try { localStorage.setItem('limud-fs2', zi); } catch (e) {}
   }
   document.querySelectorAll('.fs button').forEach((b) => b.onclick = () => { zi = Math.min(ZS.length - 1, Math.max(0, zi + +b.dataset.fs)); applyZ(); });
   applyZ();
