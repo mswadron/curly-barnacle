@@ -30,6 +30,13 @@ LIT = {
     "selichot_polin5": ("Selichot Nusach Polin, Fifth Day of the Ten Days of Penitence 7", "סליחות, יום ה' של עשרת ימי תשובה", "סליחות נוסח פולין"),
     "kinot11": ("Kinnot for Tisha B'Av (Ashkenaz), Kinot for Tisha B'Av Day 11", "קינה: איכה אלי קוננו מאליו", "קינות לתשעה באב, נוסח אשכנז"),
     "kinot24": ("Kinnot for Tisha B'Av (Ashkenaz), Kinot for Tisha B'Av Day 24", "קינה: תסתר לאלם תרשישים מרון", "קינות לתשעה באב, נוסח אשכנז"),
+    "shab_yotzer": ("Siddur Ashkenaz, Shabbat, Shacharit, Blessings of the Shema, First Blessing before Shema", "ברכת יוצר לשבת (אל אדון)", "סידור אשכנז (דעת)"),
+    "eleh_ezkera": ("The Koren Yom Kippur Mahzor; Ashkenaz, Musaf, Eleh Ezkera", "אלה אזכרה, מוסף יום הכפורים", "מחזור קורן, נוסח אשכנז"),
+    "avodah": ("Machzor Yom Kippur Ashkenaz, Musaf for Yom Kippur, The Avodah Service", "סדר העבודה: אמיץ כח, מוסף יום הכפורים", "מחזור מצודה, נוסח אשכנז"),
+    "rh_eiladon": ("Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, First Day of Rosh Hashana, Eil Adon", "ברכת יוצר, שחרית יום א' של ראש השנה", "מחזור מצודה, נוסח אשכנז"),
+    "kieshmera": ("Siddur Sefard, Shabbat Day Meal, Zemirot 37-44", "זמר לשבת: כי אשמרה שבת (ר' אברהם אבן עזרא)", "סידור ספרד (תורת אמת)"),
+    "mv_shmini": ("Machzor Vitry, Preludes for Maariv 464", "מעריב לליל שמיני עצרת: ביום השמיני", "מחזור ויטרי (ברלין תרנ\"ג)"),
+    "gabirol_neg": ("Azharot of Solomon ibn Gabirol, Negative Commandments", "אזהרות ר' שלמה אבן גבירול, מצוות לא תעשה", "דפוס וילנא תרל\"ט"),
 }
 # Keys beginning with w_ are Wikisource pages, defined in tools/wiki_lit.py (built into wiki_lit.json).
 
@@ -90,7 +97,8 @@ E = [
       q=["בְּזֹאת יָדַעְתִּי כִּי יֵשׁ לְךָ לִזְכּוֹר, אֲבָל תָּשׁוֹחַ עָלַי נַפְשִׁי עַד שֶׁתִּזְכּוֹר"], kind="line",
       lit=[("zachor", "בזאת ידעתי כי יש לך לזכור", None)]),
  dict(sec="nach", ref="Rashi on Zechariah 5:11", sub=(2,), label='רש"י זכריה ה:יא', paytan="הקלירי",
-      q=["רְבִיעִית הִיא שְׁמִינִית"], kind="line", lit=[]),
+      q=["רְבִיעִית הִיא שְׁמִינִית"], kind="line",
+      lit=[("w_achot", "רביעית והיא שמינית", 'רש"י: "רביעית היא שמינית"; בויקיטקסט: "והיא רביעית והיא שמינית".')]),
  dict(sec="nach", ref="Rashi on Daniel 8:14:2", label='רש"י דניאל ח:יד', paytan="רבי אלעזר הקליר",
       q=["שְׁבוּעִים שִׁשָּׁה"], kind="line",
       lit=[("hachodesh", "ויתכסה מהם שבעים", "בנוסח הסידור שבספריא: \"שבעים שבעה\". רש\"י מביא \"שבועים ששה\".")],

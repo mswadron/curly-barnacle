@@ -50,7 +50,7 @@ WHEN = {
     "Rashi on Psalms 42:5:4": [("shekalim", "text", "יוצר")],
     "Rashi on Psalms 121:1:2": [("sukkos", "text", "סלוק כי אקח מועד, יום ב'")],
     "Rashi on Song of Songs 4:10:1": [("pesach", "text", "יוצר אור ישע מאושרים, יום א'")],
-    "Rashi on Zechariah 5:11": [("unknown", None, None)],
+    "Rashi on Zechariah 5:11": [("shmini", "text", "קדושתא אחות אשר לך כספת, יום א' (מנהג וורמייזא)")],
     "Rashi on Lamentations 1:6:2": [("teshuva", "text", "סליחות יום ב'")],
     "Rashi on Lamentations 3:20:1": [("zachor", "text", "יוצר")],
     "Rashi on Daniel 8:14:2": [("hachodesh", "text", "סלוק היוצר")],

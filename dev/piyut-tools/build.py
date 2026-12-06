@@ -82,7 +82,9 @@ LITSLOT = {'shekalim': 'shekalim', 'zachor': 'zachor', 'parah': 'parah', 'hagado
     'w_blulei': 'hagadol', 'w_atakonanta': 'yk', 'w_negdecha': None, 'w_etchayil': 'rh', 'w_tzaaka': None, 'w_haadir': 'yk',
     'w_vayeehav': 'purim', 'w_korei': 'purim', 'w_zecharbris': 'selichot', 'w_zachor_y': 'zachor', 'w_imneni': 'azharos',
     'w_amhut': 'shabbos', 'w_ezkera': 'selichot', 'w_upad': 'rh', 'w_kadosh': 'yk', 'w_azbeyom': 'yk', 'w_imrascha': 'rh',
-    'w_orach': 'azharos', 'w_aadif': 'chanukah'}
+    'w_orach': 'azharos', 'w_aadif': 'chanukah',
+    'shab_yotzer': 'shabbos', 'eleh_ezkera': 'yk', 'avodah': 'yk', 'rh_eiladon': 'rh', 'kieshmera': 'shabbos', 'gabirol_neg': 'azharos', 'mv_shmini': 'shmini',
+    'w_achot': 'shmini', 'w_eimat': 'pesach', 'w_azreishit': 'azharos', 'w_yisrael': None, 'w_melech': 'rh', 'w_einkemidat': None}
 # automatic matches that are only a shared verse, not the piyut the Rishon means
 NOAUTO = {('Machzor Vitry, Laws of the Four Species 384:1', 'rh1_musaf'), ('Siddur Rashi 306:1', 'rh1_musaf')}
 def auto_when(e, lits):
