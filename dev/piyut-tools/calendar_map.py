@@ -57,6 +57,7 @@ WHEN = {
     "Rashi on Daniel 12:12:1": [("hachodesh", "text", "סלוק היוצר")],
     "Rashi on I Chronicles 25:3:1": [("shekalim", "text", "קדושתא של היוצר")],
     "Rashi on I Chronicles 28:9:1": [("rh", "text", "קדושתא דמוסף יום א'")],
+    "Rashi on I Chronicles 28:19:2": [("chanukah", "rishon", "סילוק הקרובץ של שבת חנוכה, \"מנשה את אפרים\"")],
     "Rashi on II Chronicles 20:1:1": [("zachor", "text", "זכור איש")],
     "Rashi on II Chronicles 22:11:1": [("rh", "text", "זכרונות, מוסף יום א'")],
     "Rashi on II Chronicles 35:22:1": [("tishabav", "text", "קינה איכה אלי קוננו מאליו")],

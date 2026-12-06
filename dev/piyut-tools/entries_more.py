@@ -122,6 +122,7 @@ MORE = [
  ("halacha", "Teshuvot Maharil 58:1", ["שקל כרתי או כוסברתא"], "רבינו יוסף טוב עלם", []),
  ("halacha", "Terumat HaDeshen, Part I 233:2", ["בלולי אש ומימות"], "ר' בנימין הגדול", []),
  ("halacha", "Tashbetz Katan 465:1", ["בקבלת כלה כתובת חתן"], "", []),
+ ("halacha", "Hagahot Maimoniyot, Hilkhot Chanukah 4:1", ["צרור מלהדליק בנר ישן"], "הקלי\"ר", [("chanukah", "בקרובץ של נר חנוכה המתחלת אעדיף כל שמנה")]),
 ]
 
 BOOK = {'Genesis':'בראשית','Exodus':'שמות','Leviticus':'ויקרא','Numbers':'במדבר','Deuteronomy':'דברים',
@@ -162,7 +163,8 @@ def heb(n):
 import re
 FIX = {'Rosh on Makkot 1:3:1': 'רא"ש מכות פרק א סי\' ג', 'Mordechai on Bava Batra 9:9': 'מרדכי בבא בתרא פרק ט סי\' ט',
        'Seder Troyes 9:40': 'סדר טרויש ט:מ', 'Seder Troyes 9:35': 'סדר טרויש ט:לה',
-       'Paaneach Raza, Bereshit 41': 'פענח רזא, בראשית מא'}
+       'Paaneach Raza, Bereshit 41': 'פענח רזא, בראשית מא',
+       'Hagahot Maimoniyot, Hilkhot Chanukah 4:1': 'הגהות מיימוניות, הלכות חנוכה פרק ד אות א'}
 def label(ref):
     if ref in FIX: return FIX[ref]
     for en, he in WORK:
@@ -186,6 +188,9 @@ def label(ref):
 
 # Liturgy anchors set by hand where the Rishon's wording differs from the machzor's
 EXTRA = {
+    "Ohr Zarua, Volume II 322:1": [("w_aadif", "נר חנכה אסור בו להשתמש", "אור זרוע מזכיר את הקרובה בשמה, \"אעדיף כל שמונה\", ומביא שורה מפיוט ההרחבה שבה.")],
+    "Shibbolei HaLeket, Hilkhot Milah 7:2": [("w_aadif", "בברור חיל אם ברית מגנבת", "שבלי הלקט: \"באור הנר ... אום\"; בויקיטקסט: \"באור נר ... אם\".")],
+    "Hagahot Maimoniyot, Hilkhot Chanukah 4:1": [("w_aadif", "צרורה מלדליק בנר ישן", "הגהות מיימוניות: \"צרור מלהדליק\"; בויקיטקסט: \"צרורה מלדליק\".")],
     "Da'at Zekenim on Numbers 20:8:1": [("w_upad", "נוקש בעשר", None)],
     "Paaneach Raza, Chukat 11": [("w_upad", "נוקש בעשר נחרתו בו מיתות עשר", "במחזור: \"יַעַן אֲשֶׁר נוֹקַשׁ בְּעֶשֶׂר / נֶחֶרְתוּ בוֹ מִיתוֹת עֶשֶׂר\".")],
 }

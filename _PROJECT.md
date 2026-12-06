@@ -31,6 +31,7 @@
 - In work: none.
 - Planned: Chibuk verbatim fetches; Tumah Tree B (awaiting five decisions); Ornithology Part D render approval; Sugya Scout / Source Dock.
 
+- Done 2026-12-05: piyut-rishonim Chanukah: אעדיף כל שמונה text (Or Zarua, Shibbolei HaLeket), Hagahos Maimoniyos and Divrei HaYamim entries; 176 total, 114 with text; Chanukah PDF at C:\Users\mswad\Dropbox\curly-barnacle\dev\piyut-tools\Chanukah - Piyut in the Rishonim.pdf (untracked). Open: Shabbos Chanukah kerovah מנשה את אפרים (try Ma'agarim by hand, it has a bot check).
 - Done 2026-11-24: piyut-rishonim second sweep, other Rishonim (109 new, 50 with text; 174 total).
 - Done 2026-10-09: piyut-rishonim texts from Wikisource (59/65), Teshuva MeAhava entries, new slots.
 - Done 2026-10-07: apps/piyut-rishonim (Piyut in the Rishonim, Rashi and Tosafos quoting piyut) + new Tefilah & Liturgy index section.

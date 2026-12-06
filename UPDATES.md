@@ -45,3 +45,4 @@
 2026-11-05 · Rare Words in Tanach: search box no longer has autocomplete=off (the only input restriction; suspected of closing the Android keyboard on language switch).
 2026-11-05 · Rare Words in Tanach: after the Android keyboard chooser (long-press space) closes, the cursor goes back to the search box; removed the #debug log and apps/kbtest.html.
 2026-11-24 · Piyut in the Rishonim: second sweep, 109 places in other Rishonim (Chizkuni on Vayetzei 30:21 among them), 50 with piyut text; now 174 entries, 111 with text.
+2026-12-05 · Piyut in the Rishonim: Kalir's אעדיף כל שמונה found on Wikisource (Or Zarua, Shibbolei HaLeket now with text); added Hagahos Maimoniyos Chanukah 4 and Divrei HaYamim I 28:19; 176 entries, 114 with text.

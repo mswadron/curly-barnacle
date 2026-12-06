@@ -9,6 +9,8 @@ for sec, ref, qs, paytan, said in MORE:
                   stated=said))
 
 H = json.load(open('/home/claude/piyut/harvest.json'))
+# Rishonim Sefaria does not carry, taken verbatim from Wikisource (each keeps its own url)
+H.update(json.load(open('/home/claude/piyut/ws_rishon.json')))
 try: P109 = json.load(open('/home/claude/piyut/raw_tosafos_p109.json'))
 except FileNotFoundError: P109 = {}
 # Frozen: the last published build. An entry or liturgy source whose Sefaria text is not in this
@@ -80,7 +82,7 @@ LITSLOT = {'shekalim': 'shekalim', 'zachor': 'zachor', 'parah': 'parah', 'hagado
     'w_blulei': 'hagadol', 'w_atakonanta': 'yk', 'w_negdecha': None, 'w_etchayil': 'rh', 'w_tzaaka': None, 'w_haadir': 'yk',
     'w_vayeehav': 'purim', 'w_korei': 'purim', 'w_zecharbris': 'selichot', 'w_zachor_y': 'zachor', 'w_imneni': 'azharos',
     'w_amhut': 'shabbos', 'w_ezkera': 'selichot', 'w_upad': 'rh', 'w_kadosh': 'yk', 'w_azbeyom': 'yk', 'w_imrascha': 'rh',
-    'w_orach': 'azharos'}
+    'w_orach': 'azharos', 'w_aadif': 'chanukah'}
 # automatic matches that are only a shared verse, not the piyut the Rishon means
 NOAUTO = {('Machzor Vitry, Laws of the Four Species 384:1', 'rh1_musaf'), ('Siddur Rashi 306:1', 'rh1_musaf')}
 def auto_when(e, lits):
@@ -201,7 +203,7 @@ for i, e in enumerate(E):
     entries_out.append(dict(
         id='e%02d' % i, sec=e['sec'], ref=e['ref'], label=e['label'], paytan=e['paytan'],
         kind=e['kind'], quotes=e['q'], rishonHtml=shown, version=ver, source=src,
-        url='https://www.sefaria.org/' + e['ref'].replace(' ', '_').replace(',', '%2C'),
+        url=H[e['ref']].get('url') or 'https://www.sefaria.org/' + e['ref'].replace(' ', '_').replace(',', '%2C'),
         lit=lits, said=list(said) if said else None,
         when=[list(w) for w in WHEN.get(e['ref'], [])] or auto_when(e, lits)))
 
@@ -227,7 +229,7 @@ if errors:
     sys.exit(1)
 
 data = dict(slots=[dict(id=a, he=b) for a, b in SLOTS], sections=[dict(id=a, he=b) for a, b in SECTIONS], lit=lit_out, entries=entries_out,
-            built='2026-11-24')
+            built='2026-12-05')
 out = 'window.PIYUT_DATA = ' + json.dumps(data, ensure_ascii=False) + ';\n'
 open(sys.argv[1], 'w').write(out)
 print('ok', len(entries_out), 'entries,', sum(1 for x in entries_out if x['lit']), 'with full text;', len(out)//1024, 'KB')

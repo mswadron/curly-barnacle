@@ -5,6 +5,9 @@ All notable changes to **Torah Interactive**. Format loosely follows
 
 ## [Unreleased]
 
+### Added (2026-12-05)
+- Piyut in the Rishonim: Kalir's Chanukah kerovah אעדיף כל שמונה added from Wikisource; it is the piyut quoted by Or Zarua II 322 and Shibbolei HaLeket (Milah 7), now shown with its text. New entries: Hagahos Maimoniyos, Chanukah 4 (text from Wikisource, not on Sefaria), and the commentary on Divrei HaYamim I 28:19 that names the Shabbos Chanukah kerovah מנשה את אפרים (text not found). Now 176 entries, 114 with the piyut text.
+
 ### Added (2026-11-24)
 - Piyut in the Rishonim, second sweep: 109 more places where Rishonim beyond Rashi and Tosafos quote a piyut line (Chizkuni, Da'as Zekenim, Hadar Zekenim, Riva, Paaneach Raza, Rabbeinu Bachya, Rashbam, Ramban, Ibn Ezra, Tosafos Yeshanim, Ritva, Meiri, Rosh, Mordechai, Rabbeinu Yonah, Machzor Vitry, Kol Bo, Or Zarua, Tur, Shibbolei HaLeket, Smag, Seder Troyes and others), in three new sections; piyut text for 50 of them, 18 more Wikisource pages; Purim and Shabbos calendar slots; build carries the published entries over unchanged. Now 174 entries, 111 with the piyut text.
 
