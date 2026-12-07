@@ -84,7 +84,7 @@ LITSLOT = {'shekalim': 'shekalim', 'zachor': 'zachor', 'parah': 'parah', 'hagado
     'w_amhut': 'shabbos', 'w_ezkera': 'selichot', 'w_upad': 'rh', 'w_kadosh': 'yk', 'w_azbeyom': 'yk', 'w_imrascha': 'rh',
     'w_orach': 'azharos', 'w_aadif': 'chanukah',
     'shab_yotzer': 'shabbos', 'eleh_ezkera': 'yk', 'avodah': 'yk', 'rh_eiladon': 'rh', 'kieshmera': 'shabbos', 'gabirol_neg': 'azharos', 'mv_shmini': 'shmini',
-    'w_achot': 'shmini', 'w_eimat': 'pesach', 'w_azreishit': 'azharos', 'w_yisrael': None, 'w_melech': 'rh', 'w_einkemidat': None}
+    'w_achot': 'shmini', 'w_eimat': 'pesach', 'w_azreishit': 'azharos', 'w_yisrael': 'bahab', 'w_melech': 'rh', 'w_einkemidat': None}
 # automatic matches that are only a shared verse, not the piyut the Rishon means
 NOAUTO = {('Machzor Vitry, Laws of the Four Species 384:1', 'rh1_musaf'), ('Siddur Rashi 306:1', 'rh1_musaf')}
 def auto_when(e, lits):
@@ -111,12 +111,41 @@ for key, v in json.load(open('/home/claude/piyut/wiki_lit.json')).items():
     lit_out[key] = dict(ref=v['ref'], he=v['he'], nusach=v['nusach'], version=v['version'], source=v['source'], url=v['url'],
                         segs=[clean(x) for x in v['segs']])
 
-# Manuscript witnesses for a piyut's place in the service, as the cited scholar states it (text, link).
-FR = 'https://www.nli.org.il/media/1862/fraenkel_j_a.pdf#page=49'
-WITNESS = {
-    'w_odecha': ('במחזור נירנברג (1331) הפיוט בסדר שבת ראשונה של חנוכה, דף 19א, ועמו "אין צור חלף" שתוספות מביאים (דף 22א). כך מזהה פרנקל, עמ\' 49-50.', FR),
-    'w_eintzur': ('במחזור נירנברג (1331) הפיוט בסדר שבת ראשונה של חנוכה, דף 22א, ועמו "אודך כי אנפת בי" שרש"י מביא (דף 19א). כך מזהה פרנקל, עמ\' 49-50.', FR),
+# Manuscript witnesses: the 1331 Nuremberg Machzor, as listed in Yona and Avraham Fraenkel, "Tefillah u-Piyut
+# be-Machzor Nuremberg" (Jerusalem, Shevat 5768): purpose as the machzor gives it, Fraenkel's opening number
+# (mifta'ach), and the page of the article. Checked against the PDF.
+FR = 'https://www.nli.org.il/media/1862/fraenkel_j_a.pdf#page='
+NUR = {
+    'w_odecha':     ('יוצר לשבת ראשונה של חנוכה', 'א19', 49, 'שם, במפתח א22, הזולת "אין צור חלף" שתוספות מביאים. פרנקל מציין שרש"י (יחזקאל כא:יח) מביא מפיוט זה.'),
+    'w_eintzur':    ('זולת לשבת ראשונה של חנוכה', 'א22', 49, 'שם, במפתח א19, גוף היוצר "אודך כי אנפת בי" שרש"י מביא.'),
+    'w_oryesha':    ('יוצר ליום א של פסח', 'א77', 46, ''),
+    'w_afik':       ('יוצר ליום ב של פסח', 'א89', 47, ''),
+    'w_eepatros':   ('זולת לשביעי של פסח', 'א106', 52, ''),
+    'w_eimat':      ('קדושתא לשמיני של פסח', 'א120', 50, ''),
+    'w_asirim':     ('קדושתא ליום ב של פסח', 'א92', 32, ''),
+    'w_tal':        ('טל ליום א של פסח', 'א81', 36, ''),
+    'w_vayeehav':   ('קרובת י"ח לפורים', 'א47', 37, ''),
+    'w_zachor_y':   ('יוצר לשבת זכור', 'א39', 40, ''),
+    'w_orach':      ('קדושתא ליום א של שבועות', 'א145', 53, ''),
+    'w_azreishit':  ('אזהרות ליום ב של שבועות', 'א180', 28, ''),
+    'w_sheshmeot':  ('אהבה לשבת שלח לך', 'ב4', 77, ''),
+    'w_amhut':      ('זולת לשבת חתן', 'ב43', 45, ''),
+    'w_melech':     ('יוצר ליום א של ראש השנה', 'ב139', 40, ''),
+    'w_etchayil':   ('קדושתא לשחרית יום א של ראש השנה', 'ב141', 33, ''),
+    'w_upad':       ('קדושתא למוסף יום א של ראש השנה', 'ב147', 34, ''),
+    'w_vechayot':   ('קדושה למוסף יום א של ראש השנה', 'ב149', 34, ''),
+    'w_imrascha':   ('קדושתא לשחרית יום ב של ראש השנה', 'ב158', 53, ''),
+    'w_azbeyom':    ('יוצר ליום הכיפורים', 'ג17', 57, ''),
+    'w_kadosh':     ('אופן ליום הכיפורים', 'ג17', 51, ''),
+    'w_asocheach':  ('סדר העבודה ליום הכיפורים', 'ג63', 47, ''),
+    'w_erchatz':    ('קדושתא לסוכות', 'ג122', 35, ''),
+    'w_geshem':     ('תפלת גשם לשמיני עצרת', 'ג140', 36, ''),
+    'w_eshnabei':   ('אופן לשמחת תורה', 'ג148', 45, ''),
+    'w_yisrael':    ('סליחה לבה"ב', 'א13', 99, ''),
+    'w_zecharbris': ('זכור ברית לבה"ב (וכן לערב ראש השנה ולנעילה)', 'א16', 99, ''),
 }
+WITNESS = {k: (f'במחזור נירנברג (1331): {p}, מפתח {m} (פרנקל, תפילה ופיוט במחזור נירנברג, עמ\' {pg}).' + (' ' + x if x else ''), FR + str(pg))
+           for k, (p, m, pg, x) in NUR.items()}
 for k, (t, u) in WITNESS.items():
     lit_out[k]['witness'] = dict(text=t, url=u)
 

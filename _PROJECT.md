@@ -31,7 +31,7 @@
 - In work: none.
 - Planned: Chibuk verbatim fetches; Tumah Tree B (awaiting five decisions); Ornithology Part D render approval; Sugya Scout / Source Dock.
 
-- Done 2026-12-07: piyut-rishonim Nuremberg Machzor 1331 note on אודך כי אנפת / אין צור חלף (Fraenkel pp. 49-50; build.py WITNESS). Open: Fraenkel PDF not opened by Claude (NLI bot check); Ktiv 1505 machzor, אודך כי עניתני fol. 209a, חייתני vs וחייתני (Prague Ms. 250) not on site, unverified.
+- Done 2026-12-07: piyut-rishonim Nuremberg Machzor placements for 27 piyutim from Fraenkel (build.py NUR), checked against the article PDF Mordy supplied; "מפתח" = Fraenkel's opening number, not a folio. Open: Ktiv 1505 machzor, אודך כי עניתני fol. 209a, חייתני vs וחייתני (Prague Ms. 250) not on site, unverified.
 - Done 2026-12-05: piyut-rishonim text search: 27 more places with piyut text (141 of 176). Still without: 35 (list in docs/piyut-rishonim.md).
 - Done 2026-12-05: piyut-rishonim Chanukah: אעדיף כל שמונה text (Or Zarua, Shibbolei HaLeket), Hagahos Maimoniyos and Divrei HaYamim entries; 176 total, 114 with text; Chanukah PDF at C:\Users\mswad\Dropbox\curly-barnacle\dev\piyut-tools\Chanukah - Piyut in the Rishonim.pdf (untracked). Open: Shabbos Chanukah kerovah מנשה את אפרים (try Ma'agarim by hand, it has a bot check).
 - Done 2026-11-24: piyut-rishonim second sweep, other Rishonim (109 new, 50 with text; 174 total).

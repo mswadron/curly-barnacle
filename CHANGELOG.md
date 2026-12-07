@@ -6,6 +6,7 @@ All notable changes to **Torah Interactive**. Format loosely follows
 ## [Unreleased]
 
 ### Added (2026-12-07)
+- Piyut in the Rishonim: 27 machzor pages now give the piyut's place in the 1331 Nuremberg Machzor (purpose, Fraenkel's opening number, page of Fraenkel's article, with a link), checked against the article. The Chanukah note now gives openings א19 and א22, not folios. New slot: Behab fasts (selicha ישראל עמך, per Fraenkel).
 - Piyut in the Rishonim: the machzor pages for אודך כי אנפת (Rashi) and אין צור חלף (Tosafos) note that the 1331 Nuremberg Machzor has both in the first Shabbos Chanukah cycle (fol. 19a and 22a), as Fraenkel identifies on pp. 49-50, with a link. Same note in the Chanukah PDF.
 
 ### Added (2026-12-05)
