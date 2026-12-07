@@ -115,7 +115,7 @@
       const headHtml = !full && head !== undefined ? `<p class="head">${S.segs[head]}</p>` : '';
       const where = /wikisource/.test(S.url) ? 'בויקיטקסט' : 'בספריא';
       return `<div class="rule-top"></div><h3>${esc(S.he)}</h3><div class="sub">${esc(S.nusach)} · ${esc(S.version)} · <a href="${esc(S.url)}" target="_blank" rel="noopener">${where}</a></div>
-        ${notes}<div class="piyut">${headHtml}${body.join('')}</div>
+        ${S.witness ? `<p class="note">${esc(S.witness.text)} <a href="${esc(S.witness.url)}" target="_blank" rel="noopener">המאמר</a></p>` : ''}${notes}<div class="piyut">${headHtml}${body.join('')}</div>
         <button type="button" class="toggle" data-full="${k}">${full ? 'הפיוט בלבד' : 'עוד מן הסביבה במחזור'}</button>`;
     }).join('');
     $('#rail').innerHTML = pages + cite;

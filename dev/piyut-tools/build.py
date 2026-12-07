@@ -111,6 +111,15 @@ for key, v in json.load(open('/home/claude/piyut/wiki_lit.json')).items():
     lit_out[key] = dict(ref=v['ref'], he=v['he'], nusach=v['nusach'], version=v['version'], source=v['source'], url=v['url'],
                         segs=[clean(x) for x in v['segs']])
 
+# Manuscript witnesses for a piyut's place in the service, as the cited scholar states it (text, link).
+FR = 'https://www.nli.org.il/media/1862/fraenkel_j_a.pdf#page=49'
+WITNESS = {
+    'w_odecha': ('במחזור נירנברג (1331) הפיוט בסדר שבת ראשונה של חנוכה, דף 19א, ועמו "אין צור חלף" שתוספות מביאים (דף 22א). כך מזהה פרנקל, עמ\' 49-50.', FR),
+    'w_eintzur': ('במחזור נירנברג (1331) הפיוט בסדר שבת ראשונה של חנוכה, דף 22א, ועמו "אודך כי אנפת בי" שרש"י מביא (דף 19א). כך מזהה פרנקל, עמ\' 49-50.', FR),
+}
+for k, (t, u) in WITNESS.items():
+    lit_out[k]['witness'] = dict(text=t, url=u)
+
 
 # Boundaries: standard prayer text and refrains that separate one piyut from the next.
 STD = [norm(x) for x in ["ברוך אתה", "אדני שפתי", "מכלכל חיים", "מסוד חכמים", "אל נא לעולם", "ובכן",

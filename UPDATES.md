@@ -47,3 +47,4 @@
 2026-11-24 · Piyut in the Rishonim: second sweep, 109 places in other Rishonim (Chizkuni on Vayetzei 30:21 among them), 50 with piyut text; now 174 entries, 111 with text.
 2026-12-05 · Piyut in the Rishonim: Kalir's אעדיף כל שמונה found on Wikisource (Or Zarua, Shibbolei HaLeket now with text); added Hagahos Maimoniyos Chanukah 4 and Divrei HaYamim I 28:19; 176 entries, 114 with text.
 2026-12-05 · Piyut in the Rishonim: piyut text found for 27 more places (Sefaria and 6 more Wikisource pages); 141 of 176 with text.
+2026-12-07 · Piyut in the Rishonim: Nuremberg Machzor 1331 note (Fraenkel pp. 49-50) on אודך כי אנפת and אין צור חלף, site and Chanukah PDF.

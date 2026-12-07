@@ -5,6 +5,9 @@ All notable changes to **Torah Interactive**. Format loosely follows
 
 ## [Unreleased]
 
+### Added (2026-12-07)
+- Piyut in the Rishonim: the machzor pages for אודך כי אנפת (Rashi) and אין צור חלף (Tosafos) note that the 1331 Nuremberg Machzor has both in the first Shabbos Chanukah cycle (fol. 19a and 22a), as Fraenkel identifies on pp. 49-50, with a link. Same note in the Chanukah PDF.
+
 ### Added (2026-12-05)
 - Piyut in the Rishonim: liturgy found for 27 more places (Sefaria: El Adon, Eleh Ezkera, the Avodah, the Rosh Hashanah yotzer, Ki Eshmera, ibn Gabirol's azharos, Machzor Vitry's Shemini Atzeres maariv; Wikisource: אחות אשר לך כספת, אימת נוראותיך, אזהרת ראשית, ישראל עמך, מלך אזור גבורה, אין כמדת בשר מדתך; hand anchors where the Rishon's wording differs). 176 entries, 141 with the piyut text.
 - Piyut in the Rishonim: Kalir's Chanukah kerovah אעדיף כל שמונה added from Wikisource; it is the piyut quoted by Or Zarua II 322 and Shibbolei HaLeket (Milah 7), now shown with its text. New entries: Hagahos Maimoniyos, Chanukah 4 (text from Wikisource, not on Sefaria), and the commentary on Divrei HaYamim I 28:19 that names the Shabbos Chanukah kerovah מנשה את אפרים (text not found). Now 176 entries, 114 with the piyut text.
