@@ -69,7 +69,6 @@ Grouped by seder, in the order they appear on the index page.
 | Maharil's Moon | [maharils_moon.html](../apps/maharils_moon.html) | [maharils-moon.md](maharils-moon.md) |
 | Haftarah Reference | [haftarah.html](../apps/haftarah.html) | [haftarah.md](haftarah.md) |
 | Sugya Scout | [sugyascout.html](../apps/sugyascout.html) | [sugyascout.md](sugyascout.md) |
-| Ta'amei HaMikra (off the site, parked in dev/trup) | dev/trup/trup-real.html | [trup.md](trup.md) |
 
 ## Repository layout
 

@@ -50,3 +50,4 @@
 2026-12-07 · Piyut in the Rishonim: Nuremberg Machzor 1331 note (Fraenkel pp. 49-50) on אודך כי אנפת and אין צור חלף, site and Chanukah PDF.
 2026-12-07 · Piyut in the Rishonim: Nuremberg Machzor placements from Fraenkel for 27 piyutim; Chanukah note corrected to openings א19/א22; ישראל עמך placed on Behab.
 2026-12-07 · Beitzah 2:1: added Rav Chisda, Pesachim 46b (by Torah law the needs of Shabbos may be done on Yom Tov, the eruv is the marker), plus an editor question on Yom Tov sheni answered from Rashi Pesachim 46b and SA OC 503:1.
+2026-12-13 · Removed all trup files from the site (apps/_archive trup + clarinet pages, dev/trup, docs/trup.md); saved in git tag trup-archive-2026-12-13. Google showed 0 impressions for any trup page in the prior 28 days.

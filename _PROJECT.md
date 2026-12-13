@@ -20,6 +20,7 @@
 
 ## Done / in work / planned
 - Done 2026-10-14: Ta'amei HaMikra (trup sound lab) taken off the site until more ready; page parked at dev/trup/trup-real.html, tile removed from index.html. Restore: move back to apps/ and re-add the tile.
+- Done 2026-12-13: trup removed from the repo entirely (apps/_archive Trup, trup, trup-data, trup-calibrate, taamim_clarinet_synth, clarinet-lab; dev/trup incl. recordings; docs/trup.md). It was still publicly reachable by direct URL. Everything is saved in git tag trup-archive-2026-12-13; restore with: git checkout trup-archive-2026-12-13 -- <path>.
 - Done 2026-09-27: apps/arba_minim (Four Species as Plants) pushed as b0cc726.
 - Done 2026-09-28: Esrog lineages section added to apps/arba_minim (arba_minim-lineage.js).
 - Done 2026-10-01: Arba Minim content corrections (psul origin, Chasam Sofer thick-rind sign, strain drift, polyembryony).
